@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" alt="Vernal — 33 public GitHub contributions in 30 UTC days ending 2026-12-28." width="840">
+  <img src="assets/hero-light.svg" alt="Vernal — 29 public GitHub contributions in 30 UTC days ending 2026-12-29." width="840">
 </picture>
 
 **Selected work**
